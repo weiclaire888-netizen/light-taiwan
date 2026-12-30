@@ -12,5 +12,6 @@
     if (k.n) { const t = day(); once('use', 'use-' + t, t); [1, 5, 20].forEach(n => { if (k.n >= n) once('ans' + n, 'ans' + n); }); }
     if (k.net) { once('net', 'net'); hit('rooms'); }
     if (k.round) hit('rounds');
+    if (k.hit) once('f-' + k.hit, 'f-' + k.hit);
   });
 })();
